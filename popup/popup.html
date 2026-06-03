@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormGuard</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <span class="header-icon">🛡️</span>
+      <span class="header-title">FormGuard</span>
+    </header>
+
+    <main class="main">
+      <div class="status-card" id="statusCard">
+        <span class="status-icon" id="statusIcon">⏳</span>
+        <span class="status-text" id="statusText">Checking…</span>
+      </div>
+
+      <button class="btn-restore" id="restoreBtn" disabled>
+        ↩ Restore My Data
+      </button>
+
+      <p class="feedback" id="feedback"></p>
+
+      <a class="clear-link" id="clearLink" href="#" style="display:none;">🗑 Clear saved data</a>
+    </main>
+
+    <footer class="footer">
+      Data stored locally. Never leaves your device.
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
